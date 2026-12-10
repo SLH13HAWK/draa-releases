@@ -1,1 +1,6 @@
-{"versionCode":1,"versionName":"1.0","notes":"الإصدار الأول: فحص شامل للتطبيقات والصلاحيات الخطيرة، خدمات الوصول، الروت، حالة النظام، الشهادات، مع تنبيهات صوتية بالدارجة وتقرير قابل للمشاركة.","apkUrl":"https://github.com/SLH13HAWK/draa-releases/raw/main/draa-phone-shield-v1.0.apk"}
+{
+  "versionCode": 4,
+  "versionName": "2.2",
+  "notes": "الإصدار 2.2: وحدات جديدة كلها: مضاد السرقة برسائل قصيرة، قفل التطبيقات، درع الروابط المحلي مع سجل حي، فلتر المكالمات، فحص الواي فاي، فاحص ملفات التثبيت، المحلل الذكي وبصمات برامج المراقبة، مع إصلاح بخيارات وتجاهل الفحوص.",
+  "apkUrl": "https://github.com/SLH13HAWK/draa-releases/raw/main/draa-phone-shield-v2.2.apk"
+}
